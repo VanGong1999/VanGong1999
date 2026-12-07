@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="158" viewBox="0 0 960 158" role="img" aria-labelledby="title description">
+  <title id="title">AI 工程与创作</title>
+  <desc id="description">Animated terminal displaying production AI agents, RAG and inference, and AIGC for screenwriting.</desc>
+  <style>
+    .line {
+      clip-path: inset(0);
+      animation: typing 1.1s steps(32, end) backwards;
+    }
+    .second { animation-delay: 1.15s; }
+    .third { animation-delay: 2.3s; }
+    .cursor {
+      animation: reveal 3.4s step-end, blink 1.1s step-end 3.4s infinite;
+    }
+    @keyframes typing { from { clip-path: inset(0 100% 0 0); } }
+    @keyframes reveal { from { opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .cursor { animation: none; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="959" height="157" rx="19" fill="#080f23" stroke="#243456"/>
+  <path d="M1 40h958" stroke="#243456"/>
+  <circle cx="25" cy="21" r="4" fill="#fda4af"/>
+  <circle cx="41" cy="21" r="4" fill="#fcd34d"/>
+  <circle cx="57" cy="21" r="4" fill="#86efac"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <text x="79" y="27" fill="#aabce0" font-size="16">vangong@github</text>
+    <g font-size="21" xml:space="preserve">
+      <text class="line" x="24" y="72" fill="#dbe6ff"><tspan fill="#67e8f9">❯</tspan> Build production AI agents</text>
+      <text class="line second" x="24" y="103" fill="#dbe6ff"><tspan fill="#67e8f9">❯</tspan> Ship RAG and optimize inference</text>
+      <text class="line third" x="24" y="134" fill="#dbe6ff"><tspan fill="#67e8f9">❯</tspan> Create with AIGC</text>
+    </g>
+  </g>
+  <rect class="cursor" x="248" y="117" width="10" height="20" rx="2" fill="#c4b5fd"/>
+  <g fill="none" stroke="#354f81" stroke-width="1.3">
+    <path d="M864 83h35l23 23h37m-158 18h71l32-32h55" />
+    <circle cx="861" cy="83" r="3"/>
+    <circle cx="798" cy="124" r="3"/>
+  </g>
+</svg>
