@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="176" viewBox="0 0 960 176" role="img" aria-labelledby="title description">
   <title id="title">GitHub community statistics</title>
-  <desc id="description">Followers: 103. Total stars: 1,628. Total forks: 288. Public repositories: 20.</desc>
+  <desc id="description">Followers: 102. Total stars: 1,633. Total forks: 288. Public repositories: 20.</desc>
   <style>
     .signal { animation: pulse 3.6s ease-in-out infinite alternate; }
     g:nth-last-of-type(2n) .signal { animation-delay: -1.8s; }
@@ -13,14 +13,14 @@
     <rect width="210" height="140" rx="16" fill="#101b34" stroke="#293b60"/>
     <path class="signal" d="M17 0h40" stroke="#67e8f9" stroke-width="2" stroke-linecap="round"/>
     <path d="M7 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-5 5a5 5 0 0 1 10 0m3-5a2.5 2.5 0 0 0 0-5m0 7a3 3 0 0 1 3 3" transform="translate(18 18)" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="20" y="89" fill="#f1f5ff" font-size="43" font-weight="700">103</text>
+    <text x="20" y="89" fill="#f1f5ff" font-size="43" font-weight="700">102</text>
     <text x="20" y="118" fill="#67e8f9" font-size="16" font-weight="700" letter-spacing="1.15">FOLLOWERS</text>
   </g>
   <g transform="translate(260 18)">
     <rect width="210" height="140" rx="16" fill="#101b34" stroke="#293b60"/>
     <path class="signal" d="M17 0h40" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
     <path d="m10 2 2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4L2.2 7.7l5.4-.8z" transform="translate(18 18)" fill="none" stroke="#fcd34d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="20" y="89" fill="#f1f5ff" font-size="43" font-weight="700">1,628</text>
+    <text x="20" y="89" fill="#f1f5ff" font-size="43" font-weight="700">1,633</text>
     <text x="20" y="118" fill="#fcd34d" font-size="16" font-weight="700" letter-spacing="1.15">TOTAL STARS</text>
   </g>
   <g transform="translate(490 18)">
