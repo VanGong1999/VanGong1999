@@ -4,9 +4,12 @@
 
 <p align="center">
   <a href="https://github.com/VanGong1999?tab=followers"><img src="https://img.shields.io/badge/GitHub-Follow-155e75?style=for-the-badge&amp;logo=github" alt="在 GitHub 关注我"></a>
+  <a href="https://x.com/huahua11022"><img src="https://img.shields.io/badge/X-%40huahua11022-101010?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="在 X 关注 VanGong @huahua11022"></a>
   <a href="https://github.com/VanGong1999?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-Projects-5b21b6?style=for-the-badge&amp;logo=github" alt="浏览全部仓库"></a>
   <a href="https://huggingface.co/gong0907"><img src="https://img.shields.io/badge/Hugging_Face-gong0907-854d0e?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face"></a>
 </p>
+
+<p align="center">我在 X 分享 CMU AI Agents 学习笔记、模型推理实验和开源项目的开发过程，欢迎一起交流。</p>
 
 ## 📊 GitHub 概览
 
