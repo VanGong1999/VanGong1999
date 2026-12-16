@@ -9,7 +9,7 @@
   <a href="https://huggingface.co/gong0907"><img src="https://img.shields.io/badge/Hugging_Face-gong0907-854d0e?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face"></a>
 </p>
 
-<p align="center">我在 X 分享 CMU AI Agents 学习笔记、模型推理实验和开源项目的开发过程，欢迎一起交流。</p>
+<p align="center">我在 X 分享 AI 前沿资讯、AI Agent 开发和 AI Infra 实践，也会实测新模型、推荐开源工具，记录自己的项目开发过程。欢迎关注！</p>
 
 ## 📊 GitHub 概览
 
